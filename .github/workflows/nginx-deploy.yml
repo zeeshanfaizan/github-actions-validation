@@ -10,7 +10,7 @@ on:
 
 jobs:
   nginx-deployment:
-    runs-on: [self-hosted, zeeshan-selfhosted]
+    runs-on: [self-hosted, zeeshan-runner]
     
     steps:
     # Checkout the repository code
